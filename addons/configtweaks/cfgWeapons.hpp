@@ -1140,6 +1140,8 @@ class CUP_arifle_RPK74M_top_rail_belt : CUP_arifle_RPK74M_top_rail {
 		showToPlayer = 1;
 		textureType = "dual";
 	};
+	hiddenSelectionsTextures[] = {"CUP\Weapons\CUP_Weapons_AK\Data\ak74m_body_co.paa","\z\mjb\addons\flags\data\ak94m_stock_co.paa","CUP\Weapons\CUP_Weapons_AK\Data\ak74m_magazine_co.paa"};
+	//hiddenSelectionsTextures[] = {"CUP\Weapons\CUP_Weapons_AK\Data\ak74m_body_co.paa","CUP\Weapons\CUP_Weapons_AK\Data\ak74m_stock_co.paa","CUP\Weapons\CUP_Weapons_AK\Data\ak74m_magazine_co.paa"};
   };
   class mjb_CUP_arifle_AK94_top_rail : CUP_arifle_AK74M_top_rail {
 	displayName = "AK-94 (RIS Mount)";
