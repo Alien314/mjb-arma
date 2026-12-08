@@ -9,21 +9,22 @@
               ambient[] = {0.9,0.81,0.7}; \
               color[] = {180,160,130}; \
               coneFadeCoef = 10; \
+			  daylight = 1; \
               direction = "flash"; \
               flareMaxDistance = 300; \
               flareSize = 4; \
               innerAngle = 10; \
-              intensity = 4000; \
+              intensity = 400; \
               outerAngle = 80; \
               position = "flash dir"; \
               scale[] = {0}; \
               class Attenuation \
               { \
                     constant = 32; \
-                    hardLimitEnd = 105; \
+                    hardLimitEnd = 200; \
                     hardLimitStart = 15; \
                     linear = 1; \
-                    quadratic = 0.05; \
+                    quadratic = 0.04; \
                     start = 0; \
               }; \
           }; \
@@ -43,7 +44,7 @@
               flareMaxDistance = 300; \
               flareSize = 4; \
               innerAngle = 10; \
-              intensity = 4000; \
+              intensity = 400; \
               outerAngle = 80; \
               position = "flash_pos"; \
               scale[] = {0}; \
@@ -53,7 +54,7 @@
                     hardLimitEnd = 105; \
                     hardLimitStart = 15; \
                     linear = 1; \
-                    quadratic = 0.05; \
+                    quadratic = 0.04; \
                     start = 0; \
               }; \
           }; \
@@ -73,9 +74,11 @@
   LIGHTCONF(acc_esd_01_flashlight,ItemCore);
   LIGHTCONF(CUP_acc_Flashlight,ItemCore);
   LIGHTCONF(cup_acc_llm01_f,ItemCore);
-  LIGHTCONF(cup_acc_llm_flashlight,ItemCore);
+  class cup_acc_llm;
+  LIGHTCONF(cup_acc_llm_flashlight,cup_acc_llm);
   LIGHTCONF(CUP_acc_Glock17_Flashlight,ItemCore);
   LIGHTCONF(cup_acc_cz_m3x,CUP_acc_Flashlight);
+  LIGHTCONF(CUP_acc_XM8_light_module,CUP_acc_Flashlight);
   LIGHTCONF(CUP_acc_Zenit_2DS,ItemCore);
   class CUP_acc_ANPEQ_15_Flashlight_Tan_L : ItemCore
   {
