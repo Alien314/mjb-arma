@@ -602,8 +602,6 @@ private _itemUniforms = [
     //Drip
     "CUP_U_I_GUE_Anorak_01",
     "CUP_U_I_GUE_Flecktarn3",
-    "rhsgref_uniform_alpenflage",
-    "rhsgref_uniform_3color_desert",
 
     //Vanilla stuff
     "U_B_CombatUniform_mcam",
@@ -974,7 +972,6 @@ private _itemUniforms = [
     "CUP_U_O_RUS_Soldier_Masking_Suit_6Sh119_Winter_3",
     "CUP_U_O_RUS_Soldier_Masking_Suit_6Sh119_Winter_4",
     "CUP_U_O_RUS_Soldier_Masking_Suit_6Sh119_Winter_1",
-    "rhs_uniform_FROG01_wd",
     
     "mjb_U_CRYE_MCAM_NP_FULL_winter",
     "mjb_U_CRYE_MCAM_NP_Roll_winter"
@@ -1051,9 +1048,6 @@ private _itemHats = [
     "CUP_H_SLA_Boonie",
     "CUP_H_SLA_Boonie_DES",
     "CUP_H_SLA_Boonie_URB",
-    
-    // RHS Boonies
-    "rhsgref_Booniehat_alpen",
 
     // Shemags
     "H_Shemag_olive",
@@ -1072,8 +1066,6 @@ private _itemHats = [
     CUP_HAT(Burberry),
     CUP_HAT(Grey),
     CUP_HAT(tan),
-    "rhsgref_bcap_specter",
-    "rhsusf_bowman_cap",
     "mjb_H_Cap_Voin",
     "CUP_H_PMC_PRR_Headset",
 
@@ -1083,7 +1075,6 @@ private _itemHats = [
     "PLA_Patrol_cap",
 
     // blyat
-    "rhs_ushanka",
     "CUP_H_C_Ushanka_01",
     "CUP_H_C_Ushanka_02",
     "CUP_H_C_Ushanka_04",
@@ -1099,15 +1090,7 @@ private _itemHats = [
     "CUP_H_PMC_Beanie_Headphones_Black",
     "CUP_H_PMC_Beanie_Khaki",
     "CUP_H_PMC_Beanie_Headphones_Khaki",
-    "rhs_beanie_green",
-    "rhs_beanie",
-    "H_Hat_camo",
-
-    //RHS headset cosmetics
-    "rhs_6m2_nvg",
-    "rhs_6m2_1_nvg",
-    "rhs_facewear_6m2",
-    "rhs_facewear_6m2_1"
+    "H_Hat_camo"
 ];
 _itemEquipment append _itemHats;
 
@@ -1221,10 +1204,7 @@ private _itemPackMedium =
     "B_Carryall_khk",
     "B_Carryall_mcamo",
     "B_Carryall_wdl_F",
-    "B_Carryall_oli",
-    "rhs_tortila_grey",
-    "rhs_tortila_khaki",
-    "rhs_tortila_olive"
+    "B_Carryall_oli"
 ];
 _itemPackMedium append _itemPackMedLight;
 
@@ -1342,10 +1322,7 @@ private _itemFacewear = (("getNumber (_x >> 'scope') isEqualTo 2" configClasses 
 	"JCA_G_AirPurifyingRespirator_03_olive_clear_F",
 	"JCA_G_AirPurifyingRespirator_03_olive_tinted_F",
 	"JCA_G_AirPurifyingRespirator_03_sand_clear_F",
-	"JCA_G_AirPurifyingRespirator_03_sand_tinted_F",
-
-    //RHS
-    "rhs_balaclava"
+	"JCA_G_AirPurifyingRespirator_03_sand_tinted_F"
 ];*/
 
 private _itemSpecial =
@@ -1361,12 +1338,6 @@ private _itemSpecial =
     "Laserdesignator_03",
     "ACE_Vector",
     "mjb_ACE_Vector_WP",
-
-    //RHS
-    "rhsusf_bino_lerca_1200_black",
-    "rhsusf_bino_lerca_1200_tan",
-    "rhsusf_bino_m24",
-    "rhsusf_bino_m24_ard",
 
     //============================================================
     //Explosives
@@ -1402,17 +1373,6 @@ private _itemMod =
     "cup_optic_aimm_compm4_blk",
     "cup_optic_aimm_zddot_blk",
     "CUP_optic_G33_HWS_BLK",
-
-    "tier1_exps3_0_g33_black_up",
-    "tier1_exps3_0_g33_riser_black_up",
-    "tier1_exps3_0_g33_tano_up",
-    "Tier1_EXPS3_0_G33_Riser_Tano_Up",
-    "Tier1_Romeo4T_BCD_G33_Black_Up",
-    "Tier1_Romeo4T_BCD_G33_Riser_Black_Up",
-    "Tier1_Romeo4T_BCQ_G33_Black_Up",
-    "Tier1_Romeo4T_BCQ_G33_Riser_Black_Up",
-    "Tier1_Microt2_G33_Black_Up",
-    "Tier1_Microt2_G33_Riser_Black_Up",
 
     //JCA Optics
     "JCA_optic_MROS_black",
@@ -1461,9 +1421,6 @@ private _itemMod =
     "CUP_optic_pechenegscope", // 2.8x
 	"CUP_optic_PGO7V3",
 
-    "rhs_acc_1p78", // 2x
-    "rhs_acc_pgo7v3",
-
     //Others
     //============================================================
     //Muzzle Devices
@@ -1484,18 +1441,6 @@ private _itemMod =
 	"CUP_muzzle_mfsup_CSA_woodland",
 	"CUP_muzzle_mfsup_flashhider_Sa58",
 	"CUP_muzzle_fh_MP5",
-
-    "rhsgref_acc_zendl",
-    "rhs_acc_dtk",
-    "rhs_acc_dtk1983",
-    "rhs_acc_dtk4short",
-    "rhs_acc_pgs64",
-    "rhsusf_acc_ardec_m240",
-
-    "Tier1_Gemtech_Halo",
-    "Tier1_SOCOM762_2_DE",
-    "Tier1_SOCOM762_2_Black",
-    "Tier1_kac_556_qdc_cqb_black",
 
 	"MCC_CGS6_FH",
 	"MCC_JK_WarEagle",
@@ -1527,32 +1472,12 @@ private _itemMod =
 	"bipod_01_F_mtp",
 	"bipod_03_F_oli",
 	"bipod_01_F_snd",
-	"bipod_02_F_tan",
-
-    "rhsusf_acc_grip2",
-    "rhsusf_acc_kac_grip",
-    "rhsusf_acc_rvg_blk",
-    "rhs_acc_grip_rk2",
-    "rhs_acc_grip_rk6",
-    "rhsusf_acc_grip_m203_blk",
-    "rhs_acc_harris_swivel",
-    "rhsusf_acc_kac_grip_saw_bipod",
-    "rhsusf_acc_grip4_bipod",
-    "rhsusf_acc_grip4",
-    "rhsusf_acc_saw_lw_bipod",
-
-    "Tier1_SAW_Bipod_DD",
-    "Tier1_MVG_MLOK_Black",
-    "Tier1_AFG_MLOK_Black",
-    "Tier1_Larue_FUG_Black",
-    "Tier1_Harris_Bipod_Black",
-    "Tier1_Harris_Bipod_Tan",
-    "Tier1_Harris_Bipod_MLOK_Black_2",
+	"bipod_02_F_tan"//,
 
     //============================================================
     //Other rail attachments
     //============================================================
-	"ACE_DBAL_A3_Red",
+	/*"ACE_DBAL_A3_Red",
 	"ACE_DBAL_A3_Red_IP",
 	"ACE_DBAL_A3_Red_II",
 	"ACE_DBAL_A3_Red_VP",
@@ -1630,42 +1555,12 @@ private _itemMod =
     "MCC_PEQ15_FDE_IRL",
     "MCC_PEQ15_FDE_IRL",
     "MCC_PEQ15_FDE_IRL",
-    "MCC_PEQ15_FDE_IRL",
-
-    "rhsusf_acc_anpeq15side_bk",
-    "rhsusf_acc_anpeq15_bk_top",
-    "rhsusf_acc_wmx_bk",
-    "rhsusf_acc_anpeq15_wmx",
-    "rhsusf_acc_m952v",
-    "rhsusf_acc_anpeq15_bk",
-    "rhsusf_acc_anpeq16a",
-    "rhsusf_acc_anpeq16a_top",
-    "rhs_acc_2dpzenit",
-    "rhs_acc_2dpzenit_ris",
-    "rhs_acc_perst1ik",
-    "rhs_acc_perst1ik_ris",
-    "rhs_acc_perst3",
-    "rhs_acc_perst3_top",
-    "rhs_acc_perst3_2dp_h",
-
-    "Tier1_ngal_side",
-    "Tier1_m300c_black",
-    "Tier1_RAHG_NGAL_M600V_Black_FL",
-    "Tier1_416_LA5_M600V_Black_FL",
-    "Tier1_DBALPL_FL",
-    "Tier1_MW_NGAL_M600V_Black_FL",
-    "Tier1_Mk18_LA5_M600V_Black_FL",
-    "Tier1_Mk18_NGAL_M300C_Black_FL",
-    "Tier1_Mk18_NGAL_M603V_FL",
-    "Tier1_MP7_NGAL_M300C_Black_FL",
-    "Tier1_10_LA5_Side",
-    "Tier1_SCAR_NGAL_M300C_FL",
-    "Tier1_M4BII_NGAL_M300C_Black_FL",
-    "Tier1_SR25_LA5_Side",
-    "tier1_mcx_ngal_m600v_black",
-    "tier1_mcx_la5_side",
-    "tier1_mk46mod0_la5_m600v_black"
+    "MCC_PEQ15_FDE_IRL"*/
 ];
+
+// All laser/light devices
+private _itemPointer = (("getNumber (_x >> 'scope') isEqualTo 2 && {getNumber (_x >> 'ItemInfo' >> 'type') isEqualTo 301}" configClasses (configFile >> "CfgWeapons") apply {configName _x}) - []);
+_itemMod append _itemPointer;
 
 // All muzzle devices, except the L85 blank firing adapter, and some bipods for some reason
 private _itemSuppressor = (("getNumber (_x >> 'scope') isEqualTo 2 && {getNumber (_x >> 'ItemInfo' >> 'type') isEqualTo 101}" configClasses (configFile >> "CfgWeapons") apply {configName _x}) - ["CUP_acc_bfa"]);
@@ -1688,13 +1583,6 @@ _itemMod append _itemMuzzle;
 
     "cup_muzzle_snds_68spc",
 
-    "rhsusf_acc_nt4_black", // New nicer 5.56/mk20 suppressors
-    "rhsusf_acc_nt4_tan",
-    "rhsusf_acc_rotex5_grey",
-    "rhs_acc_pbs1",
-    "rhs_acc_tgpv2",
-    "rhsgref_sdn6_suppressor",
-
 	"muzzle_snds_65_ti_blk_f", // for persistent stuff
 	"muzzle_snds_338_black",
 	"muzzle_snds_93mmg",
@@ -1707,8 +1595,6 @@ _itemMod append _itemMuzzle;
     //"CUP_muzzle_mfsup_suppressor_mac10",
     "CUP_muzzle_Bizon",
     "cup_muzzle_snds_sr3m",
-
-    "rhsusf_acc_rotex_mp7",
 
 	// AR
     "cup_muzzle_snds_l85",
@@ -1751,17 +1637,6 @@ private _itemReflexSight =
     "CUP_optic_CompM2_Woodland",
     "CUP_optic_AC11704_OD",
     "CUP_optic_AC11704_Jungle",
-    
-
-    //RHS Reflex
-    "rhsusf_acc_compm4",
-    "rhsusf_acc_mrds",
-    "rhsusf_acc_mrds_fwd",
-    "rhsusf_acc_RX01_NoFilter",
-    "rhsusf_acc_eotech_xps3",
-    "rhs_acc_ekp8_18",
-    "rhsusf_acc_t1_low",
-    "rhsusf_acc_t1_low_fwd",
 
     //MCC 1x
     "MCC_EXPS3_BLK",
@@ -1806,24 +1681,12 @@ private _itemReflexSight =
     "MCC_MicroT2_UnityX_FDE",
     "MCC_GBRS_T2_BLK",
     "MCC_GBRS_T2_FDE",
-    
-    //Tier1
-    "Tier1_EXPS3_0_Tano",
-    "tier1_romeo4t_bcd_black",
-    "tier1_romeo4t_bcd_riser_black",
-    "tier1_romeo4t_bcq_black",
-    "tier1_romeo4t_bcq_riser_black",
 
     //Dovetail (Ak Sights)
     "CUP_optic_ekp_8_02",
     "CUP_optic_Kobra",
     "CUP_optic_1p63",
-    "CUP_optic_okp_7",
-
-    "rhs_acc_pkas",
-    "rhs_acc_ekp1",
-    "rhs_acc_ekp8_02",
-    "rhs_acc_npz" // B-13 adapter, doesn't get saved in loadouts regardless ;-;
+    "CUP_optic_okp_7"
 ];
 
 private _itemWeaponPistol =
@@ -1844,9 +1707,6 @@ private _itemWeaponPistol =
 
     "Flex_CUP_PLA_HGun_QSZ92",
 
-    "rhs_weap_pya",
-    "Tier1_P320",
-
     //Magazines
     "CUP_13Rnd_9x19_Browning_HP",
     "CUP_16Rnd_9x19_cz75",
@@ -1864,11 +1724,6 @@ private _itemWeaponPistol =
     
     "mjb_20rnd_58x21_mag",
 
-    "rhs_mag_9x19_17",
-
-    "Tier1_15Rnd_9x19_JHP",
-    "Tier1_17Rnd_9x19_P320_JHP",
-
     //Loose ammo
     "greenmag_ammo_9x19_basic_30Rnd",
     "greenmag_ammo_9x21_basic_30Rnd",
@@ -1881,8 +1736,7 @@ private _itemWeaponPistol =
     "optic_MRD",
     "optic_MRD_black",
     "CUP_acc_CZ_M3X",
-    "cup_acc_glock17_flashlight",
-    "tier1_x300u"
+    "cup_acc_glock17_flashlight"
 ];
 
 private _itemLeaderEquipment =
@@ -1892,9 +1746,6 @@ private _itemLeaderEquipment =
     "CUP_hgun_TaurusTracker455",
     "CUP_hgun_Deagle",
     "hgun_Pistol_heavy_02_F",
-    "Tier1_P320_TB",
-    "Tier1_Glock19_Urban",
-    "Tier1_Glock19_Urban_TB",
 
     "CUP_6Rnd_45ACP_M",
     "CUP_7Rnd_50AE_Deagle",
@@ -1904,9 +1755,6 @@ private _itemLeaderEquipment =
     "SmokeShellYellow",
 	"mjb_SmokeShellBurstOrange",
 	"mjb_SmokeShellBurstYellow",
-
-    //Cute attachments for leaders
-    "tier1_agency_compensator",
 
     // Ctab
     "ItemcTabMisc",
@@ -1986,7 +1834,6 @@ private _itemWeaponRifle =
     "CUP_arifle_HK416_Black",
 	"CUP_arifle_HK416_Desert",
 	"CUP_arifle_HK416_Wood",
-    "rhs_weap_hk416d145",
 
 	"CUP_arifle_L85A2",
 	"CUP_arifle_L85A2_NG",
@@ -2005,8 +1852,6 @@ private _itemWeaponRifle =
     "CUP_arifle_Mk17_STD_SFG_black",
     "CUP_arifle_Mk17_STD_SFG_woodland",
 
-    "Tier1_HK416D145_MW13_CTR",
-
 	"CUP_arifle_M4A1_SOMMOD_black",
     "CUP_arifle_M4A1_SOMMOD_ctrg",
     "CUP_arifle_M4A1_SOMMOD_ctrgt",
@@ -2021,7 +1866,6 @@ private _itemWeaponRifle =
     "CUP_arifle_M4A1_SOMMOD_Grip_hex",
     "CUP_arifle_M4A1_SOMMOD_Grip_snow",
     "CUP_arifle_M4A1_SOMMOD_Grip_green",
-    "rhs_weap_m4a1_blockII_KAC_bk",
 
     "CUP_arifle_Mk16_CQC_AFG",
     "CUP_arifle_Mk16_CQC_AFG_black",
@@ -2055,7 +1899,6 @@ private _itemWeaponRifle =
     "CUP_Famas_F1_Rail_Wood",
 
 	"CUP_arifle_M16A4_Base",
-    "rhs_weap_m16a4_carryhandle",
 
     "mjb_arifle_C7Alpha",
 
@@ -2067,11 +1910,6 @@ private _itemWeaponRifle =
     "Flex_CUP_PLA_ARifle_QBZ95_RIS_blk",
     "Flex_CUP_PLA_ARifle_QBZ95_RIS_FG_blk",
 
-    "rhs_weap_vhsd2",
-    "rhs_weap_vhsd2_ct15x",
-
-	"Tier1_SIG_MCX_115_Virtus",
-
     //============================================================
     //5.45x39mm
     //============================================================
@@ -2079,8 +1917,6 @@ private _itemWeaponRifle =
     "CUP_arifle_AK74",
 	
 	"CUP_arifle_AK74M_top_rail",
-    "rhs_weap_ak74m",
-    "rhs_weap_ak74m_zenitco01",
 
     "CUP_arifle_AK12_black",
     "CUP_arifle_AK12_AFG_arid",
@@ -2116,8 +1952,6 @@ private _itemWeaponRifle =
 	//============================================================
     //7.62x39mm
     //============================================================
-    "rhs_weap_savz58v",
-    "rhs_weap_savz58v_rail_black",
 
     "CUP_arifle_AK103_railed",
     "CUP_arifle_AK104_railed",
@@ -2155,12 +1989,6 @@ private _itemWeaponRifle =
 	"CUP_arifle_Sa58V_frontris",
 	"CUP_arifle_Sa58RIS1_woodland",
 	"CUP_arifle_Sa58RIS1_des",
-
-    "rhs_weap_akmn",
-    "rhs_weap_ak103",
-    "rhs_weap_ak103_zenitco01",
-    "rhs_weap_pm63",
-    "rhs_weap_m70ab2",
 
     "CUP_arifle_AK15_black",
     "CUP_arifle_AK15_AFG_arid",
@@ -2213,8 +2041,6 @@ private _itemWeaponRifle =
     
     "CUP_srifle_M14",
 
-    "rhs_weap_mk17_CQC",
-    "rhs_weap_l1a1_wood",
     "CUP_arifle_DSA_SA58_OSW_VFG",
     "CUP_arifle_FNFAL5060",
     "CUP_arifle_FNFAL5060_desert",
@@ -2621,9 +2447,6 @@ private _itemWeaponCarbine =
 	"CUP_arifle_HK416_CQB_Black",
 	"CUP_arifle_HK416_CQB_Desert",
 	"CUP_arifle_HK416_CQB_Wood",
-    "rhs_weap_hk416d10",
-
-    "Tier1_HK416D10_CTR",
 
     "CUP_arifle_XM8_Compact_Rail",
 
@@ -2636,9 +2459,6 @@ private _itemWeaponCarbine =
     "CUP_arifle_AK102_railed",
 
 	"CUP_arifle_mk18_black",
-    "rhs_weap_mk18_KAC",
-
-    "rhs_weap_vhsk2",
 
     //============================================================
     //5.45x39mm
@@ -2647,13 +2467,10 @@ private _itemWeaponCarbine =
 
 	"CUP_arifle_AKS74U",
 	"CUP_arifle_AKS74U_top_rail",
-    "rhs_weap_aks74un",
 
 	"CUP_arifle_AK105",
 	"CUP_arifle_AK105_top_rail",
 	"CUP_arifle_AK105_railed",
-    "rhs_weap_ak105",
-    "rhs_weap_ak105_zenitco01",
 
     //============================================================
     //7.62x39mm
@@ -2668,10 +2485,7 @@ private _itemWeaponCarbine =
 
 	"CUP_arifle_AK104",
 	"CUP_arifle_AK104_top_rail",
-	"CUP_arifle_AK104_railed",
-    "rhs_weap_ak104",
-    "rhs_weap_ak104_zenitco01",
-    "rhs_weap_m92"
+	"CUP_arifle_AK104_railed"
 ];
 
 private _itemWeaponAmmo =
@@ -2726,8 +2540,6 @@ private _itemWeaponAmmo =
     "CUP_30Rnd_762x39_AK47_M",
     "CUP_30Rnd_Sa58_M",
 	"CUP_30Rnd_762x39_AK103_bakelite_M",
-
-    "rhs_30Rnd_762x39mm_Savz58",
 
     //Loose ammo
     "greenmag_ammo_762x39_basic_60Rnd",
@@ -2819,6 +2631,7 @@ if (_tracer isEqualTo 'red') then {
 		"CUP_30Rnd_556x45_Tracer_Red_AK19_M",
 		"CUP_20Rnd_556x45_Stanag_Tracer_Red",
         "CUP_30Rnd_TE1_Red_Tracer_556x45_AUG",
+		"mjb_CUP_30Rnd_TE1_IR_Tracer_556x45_AUG",
 
 		// 5.8x42mm
         "mjb_30Rnd_580x42_Mag_Tracer_Red",
@@ -2838,7 +2651,6 @@ if (_tracer isEqualTo 'red') then {
 		"CUP_30Rnd_Sa58_M_TracerR",
 		"CUP_30Rnd_TE1_Red_Tracer_762x39_AK47_M",
         "CUP_30Rnd_TE1_Red_Tracer_762x39_AK103_bakelite_M",
-		"rhs_30Rnd_762x39mm_Savz58_tracer",
 
 		"mjb_CUP_30Rnd_TE1_IR_Tracer_762x39_AK47_M",
 		"mjb_CUP_30Rnd_Sa58_M_TracerIR",
@@ -3060,6 +2872,7 @@ if (_tracer isEqualTo 'red') then {
 		"CUP_20Rnd_556x45_Stanag_Tracer_Yellow",
         "CUP_20Rnd_556x45_Stanag_Tracer_Green",
         "CUP_30Rnd_TE1_Yellow_Tracer_556x45_AUG",
+		"mjb_CUP_30Rnd_TE1_IR_Tracer_556x45_AUG",
 
 		// 5.8x42mm
         "30Rnd_580x42_Mag_Tracer_F",
@@ -3079,7 +2892,6 @@ if (_tracer isEqualTo 'red') then {
 		"CUP_30Rnd_Sa58_M_TracerY",
 		"CUP_30Rnd_TE1_Yellow_Tracer_762x39_AK47_M",
         "CUP_30Rnd_TE1_Yellow_Tracer_762x39_bakelite_AK103_M",
-		"rhs_30Rnd_762x39mm_Savz58_tracer",
 
 		"mjb_CUP_30Rnd_TE1_IR_Tracer_762x39_AK47_M",
 		"mjb_CUP_30Rnd_Sa58_M_TracerIR",
@@ -3333,9 +3145,6 @@ private _itemWeaponCQB =
 	"JCA_smg_UMP_AFG_sand_F",
 	"JCA_smg_UMP_VFG_sand_F",
 
-    "rhs_weap_pp2000",
-    "rhsusf_weap_MP7A2",
-
     //Shotguns
     "CUP_sgun_M1014_vfg",
 	"CUP_sgun_M1014_solidstock",
@@ -3344,9 +3153,6 @@ private _itemWeaponCQB =
     "CUP_sgun_Saiga12K",
 	"CUP_sgun_Saiga12K_top_rail",
     "CUP_sgun_SPAS12",
-
-    "rhs_weap_M590_8RD",
-    "rhs_weap_M590_5RD",
 
     //============================================================
     //Accessories
@@ -3373,9 +3179,6 @@ private _itemWeaponCQB =
 	"JCA_25Rnd_45ACP_UMP_IR_Mag",
 	"JCA_25Rnd_45ACP_UMP_IR_Sand_Mag",
 
-    "rhs_mag_9x19mm_7n21_20",
-    "rhs_mag_9x19mm_7n21_44",
-
     //Shotguns
     "ACE_6Rnd_12Gauge_Pellets_No0_Buck",
 	"6Rnd_12Gauge_Slug",
@@ -3389,10 +3192,6 @@ private _itemWeaponCQB =
     "CUP_8Rnd_12Gauge_Slug",
 	"CUP_6Rnd_12Gauge_Pellets_No00_Buck",
 	"CUP_6Rnd_12Gauge_Slug",
-
-    "rhsusf_8Rnd_00Buck",
-    "rhsusf_5Rnd_00Buck",
-    "rhsusf_5Rnd_Slug",
 
     //============================================================
     //Loose ammo
@@ -3433,9 +3232,6 @@ private _itemWeaponAR =
     "CUP_arifle_HK_M27",
     "CUP_arifle_HK_M27_VFG",
 
-    "rhs_weap_m27iar",
-    "rhs_weap_m27iar_grip",
-
     //5.56 belt fed
     "CUP_lmg_L110A1",
     "CUP_lmg_minimi_railed",
@@ -3444,22 +3240,11 @@ private _itemWeaponAR =
     "CUP_lmg_m249_pip3",
     "CUP_lmg_m249_pip4",
     "CUP_lmg_m249_pip2",
-    
-
-    "rhs_weap_m249_pip_ris",
-    "rhs_weap_m249_pip_L_para",
-    "rhs_weap_m249_light_S",
-    "rhs_weap_m249_pip_S_para",
-
-    "Tier1_MK46_Mod0",
-    "Tier1_MK46_Mod1_Savit",
 
     //============================================================
     //5.45x39mm
     //============================================================
     "CUP_arifle_RPK74_45",
-
-    "rhs_weap_rpk74m",
 
     //============================================================
     //5.8x42mm
@@ -3478,7 +3263,7 @@ private _itemWeaponAR =
     //============================================================
     //7.62x51mm
     //============================================================
-    "CUP_lmg_UK59",
+    "CUP_lmg_UK59"//,
     //"CUP_lmg_M60E4",
     //"CUP_lmg_MG3_rail",
 
@@ -3488,16 +3273,11 @@ private _itemWeaponAR =
     //"CUP_lmg_Pecheneg_B50_vfg",
     //"CUP_lmg_Pecheneg_top_rail_B50_vfg",
 
-    //"rhs_weap_pkm",
-    //"rhs_weap_pkp",
-
     //============================================================
     //LMG Accessories
     //============================================================
 
 	//"CUP_optic_ElcanM145",
-    "rhsusf_acc_elcan",
-    "rhsusf_acc_elcan_ard"
 ];
 
 private _itemWeaponSFAR =
@@ -3581,18 +3361,9 @@ private _itemWeaponSFSharpshooter =
     "CUP_arifle_HK417_20_Desert",
     "CUP_arifle_HK417_20_Wood",
 
-    "rhs_weap_m14ebrri",
-    "rhs_weap_sr25",
-    "rhs_weap_sr25_ec",
-
-    "Tier1_SR25_EC",
-
     //7.62x54mmR
     "CUP_srifle_SVD",
     "CUP_srifle_SVD_top_rail",
-
-    "rhs_weap_svds",
-    "rhs_weap_svdp",
 
     "ace_tripod",
     "ace_csw_m220CarryTripod", // can deploy bipod on these
@@ -3610,13 +3381,9 @@ private _itemWeaponSFSharpshooter =
     "CUP_20Rnd_762x51_B_M110",
     "CUP_20Rnd_762x51_L129_M",
 
-    "rhsusf_20Rnd_762x51_SR25_m993_Mag",
-
     //7.62x54mmR
     "10Rnd_762x54_Mag",
-	"CUP_10Rnd_762x54_SVD_M",
-
-    "rhs_10Rnd_762x54mmR_7N14"
+	"CUP_10Rnd_762x54_SVD_M"
 ];
 _itemWeaponSFSharpshooter append _itemWeaponSFSharpshooterAmmo;
 
@@ -3629,12 +3396,7 @@ private _itemWeaponSniper =
     "CUP_srifle_ksvk",
     "CUP_srifle_M107_Pristine",
     "CUP_srifle_M24_blk",
-	"CUP_srifle_M2010_blk",
-
-    "rhs_weap_m24sws",
-    "rhs_weap_m40a5",
-    "rhs_weap_t5000",
-    "RHS_weap_m107"
+	"CUP_srifle_M2010_blk"
 ];
 
 private _itemSniper =
@@ -3655,18 +3417,10 @@ private _itemSniper =
     "CUP_optic_LeupoldMk4_25x50_LRT_pip",
     "CUP_optic_SB_3_12x50_PMII",
 
-    "Tier1_Shortdot_Geissele_Docter_Black",
-    "tier1_shortdot_geissele_black_vanilla",
-    "Tier1_Razor_Gen3_110_Geissele_Docter",
-
 	//MCC 10x
 	"MCC_Mark5_10_BLK",
 	"MCC_Vortex_Elanor_Acro_BLK",
 	"MCC_ZCO_10_BLK_DMR",
-
-    "rhsusf_acc_premier_mrds",
-    "rhsusf_acc_leupoldmk4_2",
-    "rhsusf_acc_nxs_3515x50f1_md_sun",
 
     "ace_5rnd_127x99_api_mag",
     "ace_10rnd_127x99_api_mag",
@@ -3683,15 +3437,7 @@ private _itemSniper =
 	"CUP_5Rnd_762x67_M2010_M",
 	"CUP_5Rnd_TE1_Red_Tracer_762x67_M2010_M",
 
-    "rhsusf_5Rnd_762x51_m118_special_Mag",
-    "rhsusf_5Rnd_762x51_m993_Mag",
-    "rhsusf_10Rnd_762x51_m118_special_Mag",
-    "rhsusf_10Rnd_762x51_m993_Mag",
-    "rhs_5Rnd_338lapua_t5000",
-
 	"CUP_smg_MP7",
-    "rhsusf_weap_MP7A2_folded",
-    "rhsusf_acc_rotex_mp7",
 
     "CUP_40Rnd_46x30_MP7",
     "ACE_ATragMX",
@@ -3705,38 +3451,23 @@ private _itemSniper =
 
     "cup_optic_acog",
     "cup_optic_acog_ta01nsn_rmr_black",
-    "rhsusf_acc_acog_rmr",
 
     "CUP_optic_Elcan_SpecterDR_RMR_black",
     "cup_optic_elcan_specterdr_kf_black",
     "cup_optic_sb_11_4x20_pm",
 
-    "rhsusf_acc_su230",
-    "rhsusf_acc_su230_mrds",
-    "rhsusf_acc_su230a", //zeroed for 7.62
-    "rhsusf_acc_su230a_mrds", //same but with a red dot
-	"rhsusf_acc_acog_mdo",
-
-    "Tier1_razor_gen2_16",
-    "tier1_razor_gen2_16_vanilla",
-
     //dovetail mounted
     "CUP_optic_PSO_1",
     "cup_optic_pso_1_1_open",
 
-    "rhs_acc_pso1m21",
-
     // muzzle devices
-    "rhsusf_acc_sr25s",
     "CUP_muzzle_snds_KZRZP_SVD",
 
     "CUP_muzzle_snds_AWM",
     "CUP_optic_PSO_3_open",
     "CUP_muzzle_mfsup_Suppressor_M107_Black",
     "CUP_Mxx_camo_half",
-    "muzzle_snds_B",
-
-    "rhsusf_acc_m24_silencer_black"
+    "muzzle_snds_B"
 ];
 private _itemSniperAmmo = [
     "greenmag_ammo_127x99_basic_30Rnd",
@@ -3832,18 +3563,11 @@ private _itemWeaponGL =
 	"arifle_MSBS65_GL_camo_F",
 	"arifle_MSBS65_GL_sand_F",
 
-    "rhs_weap_hk416d145_m320",
-
 	"CUP_arifle_M16A4_GL",
-    "rhs_weap_m16a4_carryhandle_M203",
 
     "mjb_arifle_C7Bravo",
 
 	"CUP_arifle_mk18_m203_black",
-    "rhs_weap_mk18_m320",
-
-    "rhs_weap_vhsd2_bg",
-    "rhs_weap_vhsd2_bg_ct15x",
 
     //5.45x39mm
     "CUP_arifle_AK74M_GL",
@@ -3851,8 +3575,6 @@ private _itemWeaponGL =
     "CUP_arifle_AK12_GP34_bicolor",
 	"CUP_arifle_AK107_GL",
 	"CUP_arifle_AK107_GL_top_rail",
-
-    "rhs_weap_ak74m_gp25",
 
     "CUP_arifle_AK12_GP34_black",
     "CUP_arifle_AK12_GP34_arid",
@@ -3882,9 +3604,7 @@ private _itemWeaponGL =
     "CUP_arifle_AKS74_GL_Early",
 	"CUP_arifle_AK103_GL",
 	"CUP_arifle_AK103_GL_top_rail",
-	"CUCUP_arifle_AK103_GL_railed",
-
-    "rhs_weap_ak103_gp25",
+	"CUP_arifle_AK103_GL_railed",
 
     "CUP_arifle_AK15_GP34_black",
     "CUP_arifle_AK15_GP34_arid",
@@ -3947,7 +3667,6 @@ private _itemWeaponGL =
 	"mjb_1Rnd_impactSmonkPink",
 
 	"CUP_1Rnd_HEDP_M203",
-	"rhs_mag_M433_HEDP",
 
 	"mjb_blug",
 	"mjb_M576buck",
@@ -3959,8 +3678,6 @@ private _itemWeaponGL =
     "CUP_1Rnd_SmokeBlue_GP25_M",
     "CUP_1Rnd_SmokeRed_GP25_M",
     "CUP_1Rnd_SmokeGreen_GP25_M",
-    "rhs_VOG25",
-    "rhs_VG40TB",
 
 	"mjb_VOGMDP",
 	"mjb_slog"
@@ -3971,19 +3688,13 @@ private _itemWeaponSFSL =
     "CUP_lmg_m249_para_gl",
     "CUP_arifle_AK107_GL_railed",
     "CUP_arifle_AK108_GL_railed",
-    "CUP_arifle_AK109_GL_railed",
-
-    "rhs_weap_ak74mr_gp25",
-    "rhs_weap_M320",
-    "rhs_VG40MD"
+    "CUP_arifle_AK109_GL_railed"
 ];
 
 private _itemMedic =
 [
     //BIS
-    "B_Carryall_oucamo",
-
-    "rhs_tortila_black"
+    "B_Carryall_oucamo"
 ];
 
 private _itemWeaponLAT =
@@ -4000,13 +3711,6 @@ private _itemWeaponLAT =
     //"CUP_launch_MAAWS",
     //"cup_optic_maaws_scope",
 
-    //"rhs_weap_rpg75", // Not much better than m72s in the configs
-    //"rhs_weap_M136", // HEAT
-    //"rhs_weap_M136_hedp", // Not great for AT
-    //"rhs_weap_M136_hp", // High Penetration
-
-    "rhs_acc_at4_handler",
-
     //Launchers in Backpack - should work with the normal class now?
 	"CUP_RPG26_M",
 	"CUP_M72A6_M",
@@ -4018,12 +3722,9 @@ private _itemWeaponLAT =
     "mjb_M72A10_M"
 ];
 
-//if !(isClass (configFile >> "CfgWeapons" >> "rhs_weap_rpg7")) then {};
 private _itemWeaponRLAT =
 [
-	"CUP_launch_RPG7V"//,
-
-    //"rhs_weap_rpg7" // reloadable
+	"CUP_launch_RPG7V"
 ];
 
 private _itemAmmoLAT =
@@ -4036,19 +3737,9 @@ private _itemAmmoLAT =
 	//"CUP_PG7VR_M",
 	//"CUP_TBG7V_M",
 
-    // "rhs_rpg7_OG7V_mag",
-    // "rhs_rpg7_PG7V_mag",
-    // "rhs_rpg7_PG7VL_mag", // High pen
-    // "rhs_rpg7_PG7VM_mag", //
-    // "rhs_rpg7_PG7VR_mag", // Very High Pen Tandem
-    // "rhs_rpg7_PG7VS_mag", // Between VM and VL, ~AT4 HEAT
-    // "rhs_rpg7_TBG7V_mag",
-    // "rhs_rpg7_type69_airburst_mag"
-
     //"MRAWS_HE_F",
     //"MRAWS_HEAT55_F"
 ];
-//if !(isClass (configFile >> "CfgWeapons" >> "rhs_weap_rpg7")) then {_itemAmmoLAT append _cupRPGs};
 
 private _itemWeaponMAT =
 [
@@ -4187,11 +3878,6 @@ private _itemWeaponMMG =
 	"CUP_lmg_M240",
     "CUP_lmg_FNMAG_RIS_modern",
 
-    "rhs_weap_m240G",
-    "rhs_weap_m240B",
-
-    "Tier1_MK48_Mod1",
-
     // High magnification scopes go byebye for now.
 	/*
     //scopes
@@ -4199,11 +3885,6 @@ private _itemWeaponMMG =
     "cup_optic_acog2",
 	"CUP_optic_ACOG_TA648_308_Black",
     "CUP_optic_ElcanM145",
-
-    "rhsusf_acc_su230",
-    "rhsusf_acc_su230_mrds",
-    "rhsusf_acc_su230a",
-    "rhsusf_acc_su230a_mrds",
 	*/
 
     //tripods
@@ -4278,11 +3959,6 @@ private _itemSF =
     "Mechanism",
     "G2_Gunslinger",
     "Paratus",
-    "rhsusf_plateframe_rifleman",
-    "rhsusf_plateframe_machinegunner",
-    "rhsusf_plateframe_medic",
-    "rhsusf_plateframe_teamleader",
-    "rhsusf_mbav_mg",
 	"CUP_V_B_MTV_MG",
 	"CUP_V_B_Ciras_Khaki3",
 	"CUP_V_B_Ciras_Khaki2",
@@ -4291,6 +3967,8 @@ private _itemSF =
     //Weapons
     "CUP_smg_MP5SD6",
     "CUP_sgun_AA12",
+
+	"mjb_CUP_launch_M136CS",
 
     "CUP_20Rnd_B_AA12_Buck_00",
     "CUP_20Rnd_B_AA12_Slug",
@@ -4305,22 +3983,6 @@ private _itemSF =
     "mjb_30Rnd_65x25_Vityaz",
 	"mjb_30Rnd_65x25_EVO",
 
-    "rhs_weap_ak74mr",
-    "rhs_weap_asval_grip",
-    "rhs_20rnd_9x39mm_SP6",
-
-    "rhs_weap_6p53",
-    "rhs_18rnd_9x21mm_7BT3",
-    "rhs_18rnd_9x21mm_7N29",
-
-    "Tier1_SIG_MCX_115_Virtus_300BLK",
-    "Tier1_30Rnd_762x35_300BLK_RNBT_EMag",
-    "Tier1_30Rnd_762x35_300BLK_SMK_EMag",
-    "Tier1_30Rnd_762x35_300BLK_EMag",
-
-    "Tier1_P320_TB",
-    "tier1_agency_compensator",
-    "tier1_sig_romeo1",
     "muzzle_snds_l",
 
     // manpad
@@ -4328,17 +3990,10 @@ private _itemSF =
 
     //Attachments
     "cup_acc_flashlight_mp5sd",
-    "Tier1_SOCOM762MG_Black",
-    "Tier1_Agency_Compensator",
 
     // SF Drip
     "G_Bandanna_aviator",
-    "G_Bandanna_blk",
-    "rhsusf_shemagh_gogg_tan",
-    "rhsusf_shemagh2_gogg_tan",
-    "rhsusf_oakley_goggles_blk",
-    "rhsusf_shemagh_tan",
-    "rhsusf_shemagh2_tan"
+    "G_Bandanna_blk"
 ];
 
 private _itemWeaponSFGL =
@@ -4373,21 +4028,9 @@ private _itemWeaponSFMG =
 	"mjb_CUP_lmg_Pecheneg_top_rail_B50_vfg_93",
 	"mjb_CUP_lmg_M240_338",
 
-    "rhs_weap_m240G",
-    "rhs_weap_m240B",
-
-    "Tier1_MK48_Mod1",
-
     //4x magnification - removed for balance for now
     //"cup_optic_hensoldtzo",
     //"cup_optic_acog2",
-
-    "rhsusf_acc_su230",
-    "rhsusf_acc_su230_mrds",
-    "rhsusf_acc_su230a",
-    "rhsusf_acc_su230a_mrds",
-
-    "Tier1_Mk48Mod1_LA5_M600V_Black_FL",
 
     "dzn_mg_tripod_universal",
     "dzn_mg_tripod_m122a1_m60mount",
@@ -4648,12 +4291,6 @@ private _itemEngineer =
     "ACE_Vector",
     "mjb_ACE_Vector_WP",
 
-    "rhs_charge_sb3kg_mag",
-    "rhs_charge_tnt_x2_mag",
-    "rhs_tr8_periscope",
-    "rhsusf_bino_leopold_mk4",
-    "rhs_mag_an_m14_th3",
-
     //Equipment
     "CUP_V_MBSS_PACA_Tan",
     "CUP_V_MBSS_PACA_CB",
@@ -4716,12 +4353,7 @@ private _itemTankCrew =
     "ItemcTabHCam",
 	"ItemAndroid",
     "ItemMicroDAGR",
-    "ItemMicroDAGRMisc",
-
-    "rhsgref_6b23_khaki",
-    "rhsusf_oakley_goggles_blk",
-    "Tier1_EXPS3_0_Black",
-    "Tier1_Larue_FUG_Black"
+    "ItemMicroDAGRMisc"
 ];
 _itemTankCrew append _itemEquipment;
 _itemTankCrew append _itemHats;
@@ -4739,36 +4371,7 @@ if (_winter) then {
 private _airHelm = [
     "H_PilotHelmetHeli_B",
     "H_PilotHelmetHeli_O",
-    "H_PilotHelmetHeli_I",
-	"rhsusf_ihadss",
-	"rhsusf_hgu56p_visor",
-	"rhsusf_hgu56p_visor_mask",
-	"rhsusf_hgu56p_visor_mask_mo",
-	"rhsusf_hgu56p_mask_smiley",
-	"rhsusf_hgu56p_visor_mask_smiley",
-	"rhsusf_hgu56p_green",
-	"rhsusf_hgu56p_visor_green",
-	"rhsusf_hgu56p_visor_mask_green",
-	"rhsusf_hgu56p_visor_mask_green_mo",
-	"rhsusf_hgu56p_green",
-	"rhsusf_hgu56p_black",
-	"rhsusf_hgu56p_visor_mask_black",
-	"rhsusf_hgu56p_visor_mask_Empire_black",
-	"rhsusf_hgu56p_white",
-	"rhsusf_hgu56p_visor_white",
-	"rhsusf_hgu56p_pink",
-	"rhsusf_hgu56p_visor_pink",
-	"rhsusf_hgu56p_visor_mask_pink",
-	"rhsusf_hgu56p_saf",
-	"rhsusf_hgu56p_visor_saf",
-	"rhsusf_hgu56p_visor_mask_saf",
-	"rhsusf_hgu56p_tan",
-	"rhsusf_hgu56p_visor_tan",
-	"rhsusf_hgu56p_visor_mask_tan",
-	"rhs_zsh7a_mike_alt",
-	"rhs_zsh7a_mike_green",
-	"rhs_zsh7a_mike_green_alt",
-	"rhs_zsh7a_mike"
+    "H_PilotHelmetHeli_I"
 ];
 
 private _itemHeloCrew =
@@ -4807,10 +4410,7 @@ private _itemHeloCrew =
     "ItemMicroDAGR",
     "ItemMicroDAGRMisc",
 
-    "G_Bandanna_aviator",
-    "rhsusf_mbav_light",
-    "Tier1_EXPS3_0_Black",
-    "Tier1_Larue_FUG_Black"
+    "G_Bandanna_aviator"
 ];
 _itemHeloCrew append _itemHats;
 _itemHeloCrew append _airHelm;
@@ -4861,10 +4461,7 @@ private _itemAirCrew =
     "ItemMicroDAGR",
     "ItemMicroDAGRMisc",
 
-    "G_Bandanna_aviator",
-	"rhs_zsh7a_alt",
-	"rhs_zsh7a",
-	"RHS_jetpilot_usaf"
+    "G_Bandanna_aviator"
 ];
 _itemAirCrew append _itemHats;
 _itemAirCrew append _airHelm;
