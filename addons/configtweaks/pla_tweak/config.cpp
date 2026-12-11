@@ -101,3 +101,28 @@ class CfgMagazineWells {
 		mjb_mags[] = {"mjb_20rnd_58x21_mag"};
 	};
 };
+
+class CBA_Extended_EventHandlers_base;
+class CfgVehicles {
+	#define APPLYXEH(var,varBase) class var : varBase { \
+		class EventHandlers { \
+			class CBA_Extended_EventHandlers : CBA_Extended_EventHandlers_base {}; \
+		}; \
+	}
+	class CUP_B_Frigate_ANZAC;
+	APPLYXEH(Flex_CUP_PLA_N_Frigate,CUP_B_Frigate_ANZAC);
+	APPLYXEH(Flex_CUP_PLA_N_I_Frigate,CUP_B_Frigate_ANZAC);
+};
+
+class Extended_InitPost_EventHandlers {
+	class Flex_CUP_PLA_N_Frigate {
+		class mjb_pla_tweak {
+			init = "_this execVM '\CUP\WaterVehicles\CUP_WaterVehicles_Fregata\scripts\spawnLadder.sqf'; (_this select 0) forceFlagTexture '\Flex_CUP_PLA_Navy_Faction\Data\Flag\PLA_Navy_Flag_co.paa'";
+		};
+	};
+	class Flex_CUP_PLA_N_I_Frigate {
+		class mjb_pla_tweak {
+			init = "_this execVM '\CUP\WaterVehicles\CUP_WaterVehicles_Fregata\scripts\spawnLadder.sqf'; (_this select 0) forceFlagTexture '\Flex_CUP_PLA_Navy_Faction\Data\Flag\PLA_Navy_Flag_co.paa'";
+		};
+	};
+};
