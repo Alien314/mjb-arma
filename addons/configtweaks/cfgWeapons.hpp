@@ -448,6 +448,7 @@ class CfgWeapons {
 	descriptionShort = "Medium machine gun <br/>Caliber: .338";
 	magazines[] = {};
 	magazineWell[] = {"CBA_338NM_LINKS"};
+	recoil = "mjb_recoil_m240B_338";
   };
 
   class CUP_lmg_Pecheneg_top_rail_B50_vfg;
@@ -456,6 +457,7 @@ class CfgWeapons {
 	descriptionShort = "Medium machine gun <br/>Caliber: 9.3x64mm";
 	magazines[] = {};
 	magazineWell[] = {"CBA_93x64_LINKS"};
+	recoil = "mjb_recoil_PK_93";
   };
 
   // .45 50m Zeroing
