@@ -46,12 +46,26 @@ class CfgRecoils {
   class recoil_mk200 : recoil_default {
 	//kickBack[] = {0.042,0.084};
 	muzzleOuter[] = {0.08,0.6,0.3,0.2}; //muzzleOuter[] = {0.08,0.6,0.6,0.2};
-	//temporary = 0.008; //temporary = 0.012; // added to the permanent recoil
+	//temporary = 0.008; //temporary = 0.012; // added to the permanent recoil, not mitigated by support/bipod
   };
   class recoil_zafir : recoil_default {
 	//kickBack[] = {0.028,0.112};
 	muzzleOuter[] = {0.1,1,0.4,0.3}; //muzzleOuter[] = {0.1,1,0.7,0.3};
 	//temporary = 0.012;
+  };
+
+  class recoil_mmg_01 : recoil_default { // both marksman mmgs
+	muzzleOuter[] = {0.12,1.5,0.4,0.3}; //muzzleOuter[] = {0.12,1.5,0.8,0.3};
+	temporary = 0.007;
+  };
+
+  class CUP_M240B_recoil;
+  class mjb_recoil_m240B_338 : CUP_M240B_recoil {
+	temporary = 0.010;
+  };
+  class CUP_PK_recoil;
+  class mjb_recoil_PK_93: CUP_PK_recoil {
+	temporary = 0.0076;
   };
 };
 //*/
