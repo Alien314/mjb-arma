@@ -124,11 +124,13 @@ class CfgSoundSets {
 	volumeFactor = 0.45; \
 	occlusionFactor = 0.7; \
   }
-
+  //
   class jsrs_2025_basic_movement_soundset;
   TACT(jsrs_2025_basic_gear_tactical_SoundSet,jsrs_2025_basic_movement_SoundSet);
   RUN(jsrs_2025_basic_gear_run_SoundSet,jsrs_2025_basic_movement_SoundSet);
   SPRINT(jsrs_2025_basic_gear_sprint_SoundSet,jsrs_2025_basic_movement_SoundSet);
+  //CRAWL(jsrs_2025_basic_gear_crawl_SoundSet,jsrs_2025_basic_movement_SoundSet);
+  //WALK(jsrs_2025_basic_gear_walk_SoundSet,jsrs_2025_basic_movement_SoundSet);
   //CRAWL(jsrs_2025_basic_movement_crawl_SoundSet,jsrs_2025_basic_movement_SoundSet);
   //CRAWLIN(jsrs_2025_basic_movement_int_rev_crawl_SoundSet,jsrs_2025_basic_movement_SoundSet);
   //WALK(jsrs_2025_basic_movement_walk_SoundSet,jsrs_2025_basic_movement_SoundSet);
@@ -138,6 +140,7 @@ class CfgSoundSets {
   RUNIN(jsrs_2025_basic_movement_int_run_SoundSet,jsrs_2025_basic_movement_SoundSet);
   SPRINT(jsrs_2025_basic_movement_sprint_SoundSet,jsrs_2025_basic_movement_SoundSet);
   SPRINTIN(jsrs_2025_basic_movement_int_sprint_SoundSet,jsrs_2025_basic_movement_SoundSet);
+  //*/
 };
 
 // Louden Vehicles
@@ -149,7 +152,7 @@ class CfgSoundCurves {
 #define CURVE(var1) class var1 { \
 		points[] = {{0,1},{0.1,0.85},{0.2,0.69},{0.3,0.60},{0.4,0.52},{0.5,0.43},{0.6,0.27},{0.7,0.10},{0.8,0.05},{0.9,0.01},{1,0}}; \
 	}
-	//
+	/*/
 	CURVE(jsrs_2025_tank_tracks_volumecurve);
 	CURVE(jsrs_2025_vehicle_apcs_volumecurve);
 	//CURVE(jsrs_2025_vehicle_cars_volumecurve);
@@ -159,7 +162,6 @@ class CfgSoundCurves {
 	CURVE(jsrs_2025_vehicle_planes_volumecurve);
 	CURVE(jsrs_2025_vehicle_tanks_volumecurve);
 	CURVE(jsrs_2025_vehicle_trucks_volumecurve);
-	//*/
 
 	class jsrs_2025_vehicle_cars_volumecurve { 
 		points[] = {{0,1},{0.1,0.85},{0.1,0.8},{0.2,0.75},{0.3,0.7},{0.4,0.65},{0.5,0.6},{0.6,0.5},{0.7,0.4},{0.8,0.2},{0.9,0.01},{1,0}}; 
@@ -167,6 +169,11 @@ class CfgSoundCurves {
 
 	class jsrs_2025_vehicle_helicopters_volumecurve { 
 		points[] = {{0,1},{0.05,0.85},{0.1,0.75},{0.2,0.67},{0.3,0.62},{0.4,0.55},{0.5,0.47},{0.6,0.37},{0.7,0.25},{0.8,0.15},{0.9,0.01},{1,0}};
+	};
+	//*/
+	class jsrs_2025_vehicle_helicopters_volumecurve { 
+		points[] = {{0,0.99},{0.05,0.85},{0.1,0.75},{0.2,0.67},{0.3,0.62},{0.4,0.55},{0.5,0.47},{0.6,0.37},{0.7,0.25},{0.8,0.15},{0.9,0.08},{1,0}};
+		//points[] = {[0,0.99],[0.1,0.78],[0.2,0.7],[0.3,0.6],[0.4,0.48],[0.5,0.4],[0.6,0.3],[0.7,0.22],[0.8,0.14],[0.9,0.08],[1,0]};
 	};
 };
 
@@ -211,6 +218,7 @@ class CfgVehicles {
 			soundSetsInt[] = {"jsrs_2025_apc_t_01_engine_int_idle_soundset","jsrs_2025_apc_t_01_engine_int_drive_soundset","jsrs_2025_apc_t_01_engine_int_release_soundset","jsrs_2025_tracks_interior_modern_light_soundset","jsrs_2025_base_tanks_rattle_int_soundset","jsrs_2025_base_tanks_stress_int_soundset","jsrs_2025_base_apcs_Rain_INT_SoundSet","apc_tracked_01_tracks_brake_hard_int_soundset","apc_tracked_01_tracks_brake_soft_int_soundset","apc_tracked_01_tracks_turn_hard_int_soundset","apc_tracked_01_tracks_turn_soft_int_soundset","apc_tracked_01_drive_water_int_soundset","apc_tracked_01_drive_dirt_int_soundset","tracks_movement_dirt_int_01_soundset","tracks_surface_soft_int_soundset","tracks_surface_hard_int_soundset","tracks_surface_sand_int_soundset"};
 		};
 	};
+//*/
 
 
 	// no grunting
