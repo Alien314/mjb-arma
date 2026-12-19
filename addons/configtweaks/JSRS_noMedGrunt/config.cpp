@@ -53,7 +53,7 @@ class Extended_PreInit_EventHandlers
 class JSRS_BaseFunction;
 class CfgFunctions {
 	class JSRS {
-		class sys {
+		class functions {
 			class onFired: JSRS_BaseFunction
 			{
 				//file = "z\jsrs2025\addons\functions\functions";
@@ -65,12 +65,27 @@ class CfgFunctions {
 #endif
 			};
 			class onFiredMagazineEmpty: JSRS_BaseFunction {
-				//file = "z\jsrs2025\addons\functions\functions";
 				
 #if __has_include("\z\mjb\addons\configtweaks\cfgMagazines.hpp")
 				file = "z\mjb\addons\configtweaks\JSRS_noMedGrunt\fn_onFiredMagazineEmpty.sqf";
 #else
 				file = "z\mjb\addons\noGrunt\fn_onFiredMagazineEmpty.sqf";
+#endif
+			};
+			class onPlayerChanged: JSRS_BaseFunction {
+				
+#if __has_include("\z\mjb\addons\configtweaks\cfgMagazines.hpp")
+				file = "z\mjb\addons\configtweaks\JSRS_noMedGrunt\fn_onPlayerChanged.sqf";
+#else
+				file = "z\mjb\addons\noGrunt\fn_onPlayerChanged.sqf";
+#endif
+			};
+			class postInit: JSRS_BaseFunction {
+				
+#if __has_include("\z\mjb\addons\configtweaks\cfgMagazines.hpp")
+				file = "z\mjb\addons\configtweaks\JSRS_noMedGrunt\fn_postInit.sqf";
+#else
+				file = "z\mjb\addons\noGrunt\fn_postInit.sqf";
 #endif
 			};
 		};
@@ -152,7 +167,7 @@ class CfgSoundCurves {
 #define CURVE(var1) class var1 { \
 		points[] = {{0,1},{0.1,0.85},{0.2,0.69},{0.3,0.60},{0.4,0.52},{0.5,0.43},{0.6,0.27},{0.7,0.10},{0.8,0.05},{0.9,0.01},{1,0}}; \
 	}
-	/*/
+	//
 	CURVE(jsrs_2025_tank_tracks_volumecurve);
 	CURVE(jsrs_2025_vehicle_apcs_volumecurve);
 	//CURVE(jsrs_2025_vehicle_cars_volumecurve);
@@ -165,10 +180,6 @@ class CfgSoundCurves {
 
 	class jsrs_2025_vehicle_cars_volumecurve { 
 		points[] = {{0,1},{0.1,0.85},{0.1,0.8},{0.2,0.75},{0.3,0.7},{0.4,0.65},{0.5,0.6},{0.6,0.5},{0.7,0.4},{0.8,0.2},{0.9,0.01},{1,0}}; 
-	};
-
-	class jsrs_2025_vehicle_helicopters_volumecurve { 
-		points[] = {{0,1},{0.05,0.85},{0.1,0.75},{0.2,0.67},{0.3,0.62},{0.4,0.55},{0.5,0.47},{0.6,0.37},{0.7,0.25},{0.8,0.15},{0.9,0.01},{1,0}};
 	};
 	//*/
 	class jsrs_2025_vehicle_helicopters_volumecurve { 

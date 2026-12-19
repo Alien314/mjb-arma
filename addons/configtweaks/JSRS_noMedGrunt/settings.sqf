@@ -1,6 +1,6 @@
 
 ["z\jsrs2025\addons\functions\functions\fn_onFiredMagazineEmpty.sqf", "mjb_jsrs_fnc_onFiredMagazineEmpty"] call CBA_fnc_compileFunction;
-["z\jsrs2025\addons\functions\functions\fn_onFired.sqf", "mjb_jsrs_fnc_onFired"] call CBA_fnc_compileFunction;
+//["z\jsrs2025\addons\functions\functions\fn_onFired.sqf", "mjb_jsrs_fnc_onFired"] call CBA_fnc_compileFunction;
 
 [
     "mjb_disableJSRSMagEmpty",
