@@ -640,6 +640,22 @@ class CfgAmmo
 		airLock = 1;
 		cost = 400;
 	};
+
+	class ShellBase;
+	class CUP_Sh_PG9_AT : ShellBase {
+		airfriction = -0.000044;
+		initTime = 0.03;
+		//simulation = "shotRocket";
+		simulationStep = 0.02;
+		//thrust = 1050;
+		//thrustTime = 0.45;
+	};
+	class CUP_Sh_OG9_HE : ShellBase {
+		airfriction = -0.000044;
+		//simulation = "shotRocket";
+		//thrust = 1050;
+		//thrustTime = 0.45;
+	};
 	
 	
 	// Ammo Balance, spreadsheet with changes: https://docs.google.com/spreadsheets/d/1hBv11wZy6fM9IIj6Qh0-j3qezPhqOBt0XZLNUT1HfvQ/edit#gid=0

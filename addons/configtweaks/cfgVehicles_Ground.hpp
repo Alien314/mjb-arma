@@ -4,7 +4,7 @@ class Car : LandVehicle {
 		class CBA_Extended_EventHandlers : CBA_Extended_EventHandlers_Base {};
 	};
 };
-class Car_F;
+class Car_F : Car { class Turrets { class MainTurret; }; };
 
 delete MainTurret; // useless turret def
 
@@ -22,7 +22,55 @@ class Tank_F : Tank {
 };
 class APC_Tracked_02_base_F;
 
+class StaticWeapon : LandVehicle { class Turrets; };
+class StaticATWeapon : StaticWeapon { class Turrets : Turrets { class MainTurret; }; };
 // CUP
+
+//spg fixes
+class CUP_SPG9_base : StaticATWeapon {
+	class Turrets : Turrets {
+		class MainTurret : MainTurret {
+			discreteDistance[] = {600};//,700,800,900,1000,1100,1200,1300,1400,1500,1600,1700,1800,1900,2000,2100,2200,2300,2400,2500
+			discreteDistanceInitIndex = 0;
+			optics = 1;
+		};
+	};
+};
+
+class CUP_Hilux_Base : Car_F { };
+class CUP_Hilux_SPG9_Base : CUP_Hilux_Base {
+	class Turrets : Turrets {
+		class MainTurret : MainTurret {
+			discreteDistance[] = {600};
+			discreteDistanceInitIndex = 0;
+			ejectDeadGunner = 0;
+			optics = 1;
+		};
+	};
+};
+class CUP_LR_Base : Car_F { };
+class CUP_LR_SPG9_Base : CUP_LR_Base {
+	class Turrets : Turrets {
+		class MainTurret : MainTurret {
+			discreteDistance[] = {600};
+			discreteDistanceInitIndex = 0;
+			ejectDeadGunner = 0;
+			optics = 1;
+		};
+	};
+};
+class CUP_UAZ_Base : Car_F {};
+class CUP_UAZ_Armed_Base : CUP_UAZ_Base {};
+class CUP_UAZ_SPG9_Base : CUP_UAZ_Armed_Base {
+	class Turrets : Turrets {
+		class MainTurret : MainTurret {
+			discreteDistance[] = {600};
+			discreteDistanceInitIndex = 0;
+			ejectDeadGunner = 0;
+			optics = 1;
+		};
+	};
+};
 
 // Unforced Optics
 // interior but no vis, unopenable front hatch. addAction?

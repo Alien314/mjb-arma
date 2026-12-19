@@ -826,6 +826,16 @@ class CfgMagazines
 
 	// Vehicle Magazines
 	class VehicleMagazine;
+
+	class CUP_16Rnd_PG9_AT_M : VehicleMagazine {
+		initSpeed = 498;
+		//ammo = "M_SPG9_HEAT";
+	};
+	class CUP_16Rnd_OG9_HE_M : VehicleMagazine {
+		initSpeed = 498;
+		//ammo = "M_SPG9_HE";
+	};
+
 	class CUP_1200Rnd_TE1_Red_Tracer_30x113mm_M789_HEDP_M : VehicleMagazine {
 		displayName = "M789 12-Pak Red";
 	};
