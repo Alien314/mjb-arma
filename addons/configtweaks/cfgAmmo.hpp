@@ -620,6 +620,14 @@ class CfgAmmo
 	class MissileBase;
 	class M_Vorona_HE;
 	class M_Vorona_HEAT;
+	class Rocket_03_AP_F;
+
+	class M_Scalpel_AT : MissileBase { allowAgainstInfantry = 0; };
+	class M_Air_AA : MissileBase { allowAgainstInfantry = 0; };
+	class ammo_Missile_ShortRangeAABase : MissileBase { allowAgainstInfantry = 0; };
+	class ammo_Missile_MediumRangeAABase : MissileBase { allowAgainstInfantry = 0; };
+	class ammo_Missile_LongRangeAABase : MissileBase { allowAgainstInfantry = 0; };
+	class ammo_Missile_AntiRadiationBase : MissileBase { allowAgainstInfantry = 0; };
 
 	class ace_metis_HE : M_Vorona_HE {
 		airLock = 1;
@@ -632,6 +640,12 @@ class CfgAmmo
 		airLock = 1;
 		cost = 400;
 	};
+	class ace_dragon_dragonBase : Rocket_03_AP_F { allowAgainstInfantry = 0; };
+
+	class ACE_Hellfire_AGM114K;
+	class ACE_Hellfire_AGM114N : ACE_Hellfire_AGM114K { allowAgainstInfantry = 1; };
+	class ace_hot_HOT2;
+	class ace_hot_HOT2MP : ace_hot_HOT2 { allowAgainstInfantry = 1; };
 
 
 	// CUP
