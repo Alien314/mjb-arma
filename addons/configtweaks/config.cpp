@@ -59,6 +59,10 @@ class CfgRecoils {
 	temporary = 0.007;
   };
 
+  class recoil_pdw : recoil_default { // CPW, cup mp7, micro uzi, sa vz. 61, uzi pro mod
+	temporary = 0.012;
+  };
+
   class CUP_M240B_recoil;
   class mjb_recoil_m240B_338 : CUP_M240B_recoil {
 	temporary = 0.010;
