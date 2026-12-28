@@ -39,6 +39,61 @@ class CfgPatches {
 };
 
 class CfgAmmo {
+	class R_PG32V_F;
+	class ACE_NLAW_Penetrator;
+	// maaws init/max = 350; airfriction = 0.05;
+	class mjb_R_DZP98 : R_PG32V_F { // HEAT
+		maxSpeed = 246;
+		airFriction = 0.67;
+		thrust = 1500;
+		thrustTime = 0.15;
+	};
+	class mjb_P_DZY98 : ACE_NLAW_Penetrator {
+		ace_vehicle_damage_incendiary = 1;
+	};
+	class mjb_R_DZY98 : mjb_R_DZP98 { // HEI multi-purpose
+		ace_vehicle_damage_incendiary = 1;
+		aiAmmoUsageFlags = "64 + 128 + 256";
+		allowAgainstInfantry = 1;
+		maxSpeed = 205;
+		airFriction = 0.71;
+		submunitionAmmo = "mjb_P_DZY98";
+		thrustTime = 0.2;
+		indirectHitRange = 6;
+	};
+	class mjb_R_DZT98 : mjb_R_DZY98 { //thermo
+		aiAmmoUsageFlags = "64 + 128";
+		allowAgainstInfantry = 1;
+		submunitionAmmo = "";
+		indirectHit = 8;
+		indirectHitRange = 8;
+		warheadName = "HE";
+	};
+	class mjb_R_DZD98 : mjb_R_DZP98 { //bb
+		aiAmmoUsageFlags = "64 + 128 + 256";
+		allowAgainstInfantry = 1;
+		airlock = 1;
+		submunitionAmmo = "mjb_R_DZD98_del";
+		indirecthit = 15;
+		indirecthitrange = 10;
+		submunitionInitialOffset[] = {0,0,0.8};
+		explosive = 0.7;
+		submunitionInitSpeed = 1;
+		warheadName = "HE";
+	};
+	class mjb_R_DZD98_del : mjb_R_DZP98 {
+		submunitionAmmo = "";
+		indirecthit = 24;
+		indirecthitrange = 10;
+		airFriction = 0.01;
+		inittime = 0.02;
+		sideAirFriction = 0;
+		simulationstep = 0.02;
+		thrust = 0;
+		thrustTime = 0.01;
+		timeToLive = 0.01;
+	};
+
 	class ammo_Penetrator_Base;
 	class ammo_Penetrator_100mm_missile_LK : ammo_Penetrator_Base {
 		caliber = 40;
@@ -66,7 +121,7 @@ class CfgAmmo {
 	};
 	class ammo_Penetrator_YJ91 : ammo_Penetrator_Base { // AGM
 		caliber = 66.6667;
-	};
+	};// YJ9E uses AKD10
 };
 
 class CfgWeapons {
@@ -91,6 +146,33 @@ class CfgMagazines {
 		initSpeed = 479;
 	};
 
+	class RPG32_F;
+	class Flex_CUP_PLA_Rocket_PF98 : RPG32_F {
+		displayName = "PF-98 HEAT Rocket";
+		ammo = "mjb_R_DZP98";
+		initSpeed = 246;
+	};
+	class mjb_Flex_CUP_PLA_Rocket_PF98Y : Flex_CUP_PLA_Rocket_PF98 {
+		displayName = "PF-98 HEI Multi-Purpose Rocket";
+		descriptionShort = "Type: High Explosive Incendiary<br />Multi-Purpose<br />Caliber: 120mm";
+		displayNameShort = "HEDP";
+		ammo = "mjb_R_DZY98";
+		initSpeed = 205;
+	};
+	class mjb_Flex_CUP_PLA_Rocket_PF98T : Flex_CUP_PLA_Rocket_PF98 {
+		displayName = "PF-98 Thermobaric Rocket";
+		displayNameShort = "HE";
+		descriptionShort = "Type: Thermobaric<br />Caliber: 120mm";
+		ammo = "mjb_R_DZT98";
+		initSpeed = 205;
+	};
+	class mjb_Flex_CUP_PLA_Rocket_PF98D : Flex_CUP_PLA_Rocket_PF98 {
+		displayName = "PF-98 HE Bunker Buster Rocket";
+		displayNameShort = "HE";
+		descriptionShort = "Type: High Explosive Bunker Buster<br />Caliber: 120mm";
+		ammo = "mjb_R_DZD98";
+	};
+
 	class LK_TL2X4_AG;
 	class LK_TL2X1_AG : LK_TL2X4_AG {
 
@@ -99,6 +181,9 @@ class CfgMagazines {
 class CfgMagazineWells {
 	class CBA_58x21_qsz92 {
 		mjb_mags[] = {"mjb_20rnd_58x21_mag"};
+	};
+	class Flex_CUP_PLA_Magwell_Launch_PF98 {
+		mjb_mags[] = {"mjb_Flex_CUP_PLA_Rocket_PF98Y","mjb_Flex_CUP_PLA_Rocket_PF98T","mjb_Flex_CUP_PLA_Rocket_PF98D"};
 	};
 };
 
