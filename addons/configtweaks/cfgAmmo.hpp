@@ -276,20 +276,6 @@ class CfgAmmo
 
 	// Rocket use flags
 	// cup rpg18, smaw hedp n, smaw spotting
-
-
-	// had too short life for autocannon, vanilla does 30, these were 6 secs
-#define AC_TIME(var)	class var : BulletBase {\
-		timeToLive = 30;\
-	}
-	AC_TIME(CUP_B_20mm_AP_Tracer_Red);
-	AC_TIME(CUP_B_20mm_APHE_Tracer_Red);
-	AC_TIME(CUP_B_20mm_API_Tracer_Red);
-	AC_TIME(CUP_B_23mm_AA);
-	AC_TIME(CUP_B_23mm_APHE_No_Tracer);
-	AC_TIME(CUP_B_25mm_APFSDS_White_Tracer);
-	AC_TIME(CUP_B_30mm_CAS_Red_Tracer);
-	AC_TIME(CUP_B_30x113mm_M789_HEDP_Red_Tracer);
 	
 	class RocketBase;
 	
@@ -298,11 +284,13 @@ class CfgAmmo
 		airLock = 1;
 		cost = 50;
 		//allowAgainstInfantry = 0;
+		warheadName = "HE";
 	};
 	class R_MRAAWS_HEAT55_F : R_MRAAWS_HEAT_F {
 		aiAmmoUsageFlags = "128 + 256 + 512";
 		airLock = 1;
 		cost = 50;
+		warheadName = "HE";
 	};
 	class R_MRAAWS_HE_F : R_MRAAWS_HEAT_F {
 		aiAmmoUsageFlags = "64 + 128 + 256";
@@ -315,6 +303,7 @@ class CfgAmmo
 		aiAmmoUsageFlags = "128 + 256 + 512";
 		airLock = 1;
 		cost = 70;
+		warheadName = "HE";
 	};
 	class R_PG7_F : RocketBase {
 		aiAmmoUsageFlags = "128 + 256 + 512";
@@ -344,6 +333,8 @@ class CfgAmmo
 		//hit = 525;
 		//warheadName = "AP";
 	};
+
+	class R_PG26_AT : RocketBase { warheadName = "HE"; };
 
 	// CUP
 	class CUP_R_APILAS_AT : RocketBase {
@@ -382,43 +373,54 @@ class CfgAmmo
 		allowAgainstInfantry = 1;
 		airLock = 1;
 		cost = 50;
+		warheadName = "HE";
 	};
 	class CUP_R_PG7V_AT : RocketBase {
 		aiAmmoUsageFlags = "64 + 128 + 256";
 		allowAgainstInfantry = 1;
 		airLock = 1;
 		cost = 30;
+		warheadName = "HE";
 	};
 	class CUP_R_PG7VL_AT : RocketBase {
 		allowAgainstInfantry = 0;
 		airLock = 1;
 		cost = 50;
+		warheadName = "HE";
 	};
 	class CUP_R_PG7VM_AT : RocketBase {
 		aiAmmoUsageFlags = "64 + 128 + 256";
 		allowAgainstInfantry = 1;
 		airLock = 1;
 		cost = 50;
+		warheadName = "HE";
 	};
 	class CUP_R_PG7VR_AT : RocketBase {
 		allowAgainstInfantry = 0;
 		cost = 100;
+		warheadName = "HE";
 	};
 	class CUP_R_PZF3IT_AT : RocketBase {
 		allowAgainstInfantry = 0;
 		cost = 100;
+		warheadName = "HE";
+	};
+	class CUP_R_PZFHC_AT : CUP_R_PZF3IT_AT {
+		warheadName = "HE";
 	};
 	class CUP_R_RPG18_AT : RocketBase {
 		aiAmmoUsageFlags = "128 + 256 + 512";
 		allowAgainstInfantry = 1;
 		airLock = 1;
 		cost = 30;
+		warheadName = "HE";
 	};
 	class CUP_R_SMAW_HEDP : RocketBase {
 		aiAmmoUsageFlags = "64 + 128 + 256 + 512";
 		allowAgainstInfantry = 1;
 		airLock = 1;
 		cost = 50;
+		warheadName = "HE";
 	};
 	class CUP_R_SMAW_HEDP_N : RocketBase {
 		aiAmmoUsageFlags = "64 + 128 + 256 + 512";
@@ -431,12 +433,14 @@ class CfgAmmo
 		allowAgainstInfantry = 0;
 		airLock = 1;
 		cost = 100;
+		warheadName = "HE";
 	};
 	class CUP_R_SMAW_HEAA_N : CUP_R_SMAW_HEDP_N {
 		aiAmmoUsageFlags = "128 + 256 + 512";
 		allowAgainstInfantry = 0;
 		airLock = 1;
 		cost = 100;
+		warheadName = "HE";
 	};
 	class CUP_R_TBG7V_AT : RocketBase {
 		aiAmmoUsageFlags = "64 + 128";
@@ -642,11 +646,6 @@ class CfgAmmo
 	};
 	class ace_dragon_dragonBase : Rocket_03_AP_F { allowAgainstInfantry = 0; };
 
-	class ACE_Hellfire_AGM114K;
-	class ACE_Hellfire_AGM114N : ACE_Hellfire_AGM114K { allowAgainstInfantry = 1; };
-	class ace_hot_HOT2;
-	class ace_hot_HOT2MP : ace_hot_HOT2 { allowAgainstInfantry = 1; };
-
 
 	// CUP
 	class CUP_M_9K115_2_AT13_Saxhorn_2_AT : MissileBase {
@@ -655,7 +654,19 @@ class CfgAmmo
 		cost = 400;
 	};
 
+
+// Vehicles
+
 	class ShellBase;
+	class B_30mm_AP;
+
+
+	class ACE_Hellfire_AGM114K;
+	class ACE_Hellfire_AGM114N : ACE_Hellfire_AGM114K { allowAgainstInfantry = 1; };
+	class ace_hot_HOT2;
+	class ace_hot_HOT2MP : ace_hot_HOT2 { allowAgainstInfantry = 1; };
+
+// CUP
 	class CUP_Sh_PG9_AT : ShellBase {
 		airfriction = -0.000044;
 		initTime = 0.03;
@@ -670,6 +681,24 @@ class CfgAmmo
 		//thrust = 1050;
 		//thrustTime = 0.45;
 	};
+
+	class CUP_B_30mm_AP_Base: B_30mm_AP
+	{
+		cost=35;
+	};
+
+	// had too short life for autocannon, vanilla does 30, these were 6 secs
+#define AC_TIME(var)	class var : BulletBase {\
+		timeToLive = 30;\
+	}
+	AC_TIME(CUP_B_20mm_AP_Tracer_Red);
+	AC_TIME(CUP_B_20mm_APHE_Tracer_Red);
+	AC_TIME(CUP_B_20mm_API_Tracer_Red);
+	AC_TIME(CUP_B_23mm_AA);
+	AC_TIME(CUP_B_23mm_APHE_No_Tracer);
+	AC_TIME(CUP_B_25mm_APFSDS_White_Tracer);
+	AC_TIME(CUP_B_30mm_CAS_Red_Tracer);
+	AC_TIME(CUP_B_30x113mm_M789_HEDP_Red_Tracer);
 	
 	
 	// Ammo Balance, spreadsheet with changes: https://docs.google.com/spreadsheets/d/1hBv11wZy6fM9IIj6Qh0-j3qezPhqOBt0XZLNUT1HfvQ/edit#gid=0
