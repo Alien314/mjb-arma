@@ -66,6 +66,23 @@ private _title = "MJB Arma";
 ] call CBA_fnc_addSetting;
 
 [
+    "mjb_magSkillCoef",
+    "SLIDER",
+    ["Greenmag Mag Skill", "Multiplier for time to add rounds into a mag, lower is faster."],
+    [_title, "Player QoL"],
+    [0.6, 1.4, 0.6, 2],
+    true
+] call CBA_fnc_addSetting;
+[
+    "mjb_beltSkillCoef",
+    "SLIDER",
+    ["Greenmag Belt Skill", "Multiplier for time to add rounds to a belt, lower is faster."],
+    [_title, "Player QoL"],
+    [0.6, 1.4, 1.0, 2],
+    true
+] call CBA_fnc_addSetting;
+
+[
     "mjb_carryLocally",
     "CHECKBOX",
     ["Carry object local", "Shifts object to player when carrying for accurate rotation control."],
@@ -492,7 +509,7 @@ private _category = "AI";
     { },
     true
 ] call CBA_fnc_addSetting;
-
+/*
 [
     "mjb_plateFix",
     "CHECKBOX",
@@ -503,6 +520,7 @@ private _category = "AI";
     { },
     true
 ] call CBA_fnc_addSetting;
+*/
 
 [
     "mjb_dropPlate",
@@ -638,6 +656,15 @@ private _category = "AI";
         params ["_value"];
         mjb_arsenal_maxLoadoutInjectors = round _value;
     },
+    true
+] call CBA_fnc_addSetting;
+
+[
+    "mjb_allowGunnerLight",
+    "CHECKBOX",
+    ["Allow Gunner Illum/Spotlight", "Spotlight for gunners that can be toggled on and IR/vis modes with keybinds."],
+    [_title, "xVic Spotlight"],
+    false,
     true
 ] call CBA_fnc_addSetting;
 

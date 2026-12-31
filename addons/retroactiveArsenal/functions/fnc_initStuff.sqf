@@ -97,6 +97,9 @@ if (mjb_EMFixDiag) then {
 	}];
 };
 
+player setVariable ["greenmag_main_MagSkillCoef", (missionNamespace getVariable ["mjb_magSkillCoef",0.6]), true];
+player setVariable ["greenmag_main_MagSkillCoef", (missionNamespace getVariable ["mjb_beltSkillCoef",1.0]), true];
+
 if (!diw_armor_plates_main_aceMedicalLoaded && {mjb_timerRegain > 0}) then { [] spawn {
 	sleep 1;
 	// Credit: MajorDanvers
