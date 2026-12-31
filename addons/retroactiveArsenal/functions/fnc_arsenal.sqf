@@ -4846,9 +4846,9 @@ switch (true) do
 
 		player setVariable ['dui_unitType', "officer", true];
     };
-    case (_unitRole in ["jtac","B_Recon_JTAC_F","B_T_Recon_JTAC_F"]) :
+    case (_unitRole in ["jtac","B_T_Recon_JTAC_F"]) :
     {
-        [arsenal, (_itemEquipment + _itemFacewear + _itemBreacher + _itemSpecial + _itemMod + _itemReflexSight + _itemWeaponGL + _itemWeaponCQB + _itemWeaponRifle + _itemWeaponCarbine + _itemWeaponPistol + _itemLeaderEquipment + _itemWeaponAmmo + _itemWeaponTracerAmmo + _tarkovuniforms)] call ace_arsenal_fnc_initBox;
+        [arsenal, (_itemEquipment + _itemFacewear + _itemBreacher + _itemSpecial + _itemMod + _itemReflexSight + _itemWeaponGL + _itemWeaponCQB + _itemWeaponRifle + _itemWeaponCarbine + _itemWeaponPistol + _itemLeaderEquipment + _itemWeaponAmmo + _itemWeaponTracerAmmo + _tarkovuniforms + ["Worm_IZLIDB"])] call ace_arsenal_fnc_initBox;
 
 		player setVariable ['dui_unitType', "jtac", true];
     };
@@ -4913,6 +4913,27 @@ switch (true) do
         [arsenal, (_itemEquipment + _itemFacewear + _itemMod + _itemReflexSight + _itemSpecial + _itemWeaponSFRifle + _itemWeaponSFSharpshooter + _itemWeaponRifle + _itemWeaponPistol + _itemWeaponAmmo + _itemWeaponTracerAmmo + _itemSniper + _itemLeaderEquipment + _itemSniperAmmo + _tarkovuniforms + _itemSFScoutGhillies)] call ace_arsenal_fnc_initBox;
 
 		//player setVariable ['dui_unitType', "rifleman", true];
+    };
+        case (_unitRole in ["sfjtac","B_Recon_JTAC_F"]) :
+    {
+        [arsenal, (_itemEquipment + _itemFacewear + _itemWeaponLAT + _itemWeaponGL + _itemWeaponSFSL + _itemWeaponCQB + _itemWeaponRifle + _itemWeaponCarbine + _itemBreacher + _itemSpecial + _itemWeaponHighCapAmmo + _itemAmmoMAT + _itemWeaponARAmmo + _itemMod + _itemReflexSight + _itemWeaponPistol + _itemLeaderEquipment + _itemWeaponAmmo + _itemWeaponTracerAmmo + _itemPackMedium + _itemSF + _tarkovuniforms + _itemSFScoutGhillies + _itemWeaponSFRifle + _itemWeaponSFGL + ["Worm_IZLIDB"])] call ace_arsenal_fnc_initBox;
+
+		player setVariable ['dui_unitType', "jtac", true];
+		player setUnitTrait ["Medic", true];
+    };
+        case (_unitRole in ["sftl","B_T_Recon_TL_F"]) :
+    {
+        [arsenal, (_itemEquipment + _itemFacewear + _itemWeaponLAT + _itemWeaponGL + _itemWeaponSFSL + _itemWeaponCQB + _itemWeaponRifle + _itemWeaponCarbine + _itemBreacher + _itemSpecial + _itemWeaponHighCapAmmo + _itemAmmoMAT + _itemWeaponARAmmo + _itemMod + _itemReflexSight + _itemWeaponPistol + _itemLeaderEquipment + _itemWeaponAmmo + _itemWeaponTracerAmmo + _itemPackMedium + _itemSF + _tarkovuniforms + _itemSFScoutGhillies + _itemWeaponSFRifle + _itemWeaponSFGL)] call ace_arsenal_fnc_initBox;
+
+		player setVariable ['dui_unitType', "officer", true];
+		player setUnitTrait ["Medic", true];
+    };
+        case (_unitRole in ["sfl","B_T_officer_F"]) :
+    {
+        [arsenal, (_itemEquipment + _itemFacewear + _itemWeaponLAT + _itemWeaponGL + _itemWeaponSFSL + _itemWeaponCQB + _itemWeaponRifle + _itemWeaponCarbine + _itemBreacher + _itemSpecial + _itemWeaponHighCapAmmo + _itemAmmoMAT + _itemWeaponARAmmo + _itemMod + _itemReflexSight + _itemWeaponPistol + _itemLeaderEquipment + _itemWeaponAmmo + _itemWeaponTracerAmmo + _itemPackMedium + _itemSF + _tarkovuniforms + _itemSFScoutGhillies + _itemWeaponSFRifle + _itemWeaponSFGL)] call ace_arsenal_fnc_initBox;
+
+		player setVariable ['dui_unitType', "commander", true];
+		player setUnitTrait ["Medic", true];
     };
         case (_unitRole in ["sfsl","B_recon_TL_F"]) :
     {
@@ -5066,13 +5087,13 @@ switch (true) do
 		player setVariable ['dui_unitType', "rifleman", true];
         player setUnitTrait ["Medic", true];
     };
-        case (_unitRole in ["breacher","B_Soldier_F"]) :
+        case (_unitRole in ["breacher","B_Soldier_exp_F"]) :
     {
         [arsenal, (_itemEquipment + _itemFacewear + _itemMod + _itemWeaponCQB + _itemWeaponRifle + _itemWeaponCarbine + _itemReflexSight + _itemBreacher + _itemBreacherRoleEquipment + _itemWeaponPistol + _itemWeaponAmmo + _itemWeaponTracerAmmo + _tarkovuniforms + _itemPackMedLight)] call ace_arsenal_fnc_initBox;
 
 		player setVariable ['dui_unitType', "explosive_specialist", true];
     };
-        case (_unitRole in ["sfbreacher","B_Soldier_F"]) :
+        case (_unitRole in ["sfbreacher","B_T_Recon_exp_F"]) :
     {
         [arsenal, (_itemEquipment + _itemFacewear + _itemWeaponLAT + _itemWeaponCQB + _itemWeaponRifle + _itemWeaponCarbine + _itemBreacher + _itemBreacherRoleEquipment + _itemSpecial + _itemWeaponHighCapAmmo + _itemMod + _itemReflexSight + _itemWeaponPistol + _itemWeaponAmmo + _itemWeaponTracerAmmo + _itemPackMedium + _itemSF + _tarkovuniforms + _itemSFScoutGhillies + _itemWeaponSFRifle)] call ace_arsenal_fnc_initBox;
 
