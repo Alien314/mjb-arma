@@ -759,11 +759,11 @@ class CfgMagazines
 	};
 	IRMAG(mjb_CUP_120Rnd_TE4_LRT4_IR_Tracer_762x51_Belt_M,CUP_120Rnd_TE4_LRT4_Yellow_Tracer_762x51_Belt_M,ACE_B_762x51_Tracer_Dim,7.62mm 120Rnd MG-3 (IR-DIM TE4) Box);
 
-	IRMAG(mjb_CUP_20Rnd_TE1_IR_Tracer_762x51_FNFAL_M,CUP_20Rnd_TE1_Yellow_Tracer_762x51_FNFAL_M,mjb_CUP_B_762x51_Ball_IR,7.62mm 20Rnd FAL (IR-DIM) Mag);
-	IRMAG(mjb_CUP_20Rnd_TE1_IR_Tracer_762x51_SCAR,CUP_20Rnd_TE1_Yellow_Tracer_762x51_SCAR,mjb_CUP_B_762x51_Ball_IR,7.62mm 20Rnd SCAR (IR-DIM) Mag);
-	IRMAG(mjb_CUP_20Rnd_TE1_IR_Tracer_762x51_HK417,CUP_20Rnd_TE1_Yellow_Tracer_762x51_HK417,mjb_CUP_B_762x51_Ball_IR,7.62mm 20Rnd HK417 (IR-DIM) Mag);
-	IRMAG(mjb_CUP_20Rnd_TE1_IR_Tracer_762x51_G3,CUP_20Rnd_TE1_Yellow_Tracer_762x51_G3,mjb_CUP_B_762x51_Ball_IR,7.62mm 20Rnd G3 (IR-DIM) Mag);
-	IRMAG(mjb_CUP_20Rnd_TE1_IR_Tracer_762x51_DMR,CUP_20Rnd_TE1_Yellow_Tracer_762x51_DMR,mjb_CUP_B_762x51_Ball_IR,7.62mm 20Rnd M14 (IR-DIM) Mag);
+	IRMAG(mjb_CUP_20Rnd_TE1_IR_Tracer_762x51_FNFAL_M,CUP_20Rnd_TE1_Yellow_Tracer_762x51_FNFAL_M,ACE_B_762x51_Tracer_Dim,7.62mm 20Rnd FAL (IR-DIM) Mag);
+	IRMAG(mjb_CUP_20Rnd_TE1_IR_Tracer_762x51_SCAR,CUP_20Rnd_TE1_Yellow_Tracer_762x51_SCAR,ACE_B_762x51_Tracer_Dim,7.62mm 20Rnd SCAR (IR-DIM) Mag);
+	IRMAG(mjb_CUP_20Rnd_TE1_IR_Tracer_762x51_HK417,CUP_20Rnd_TE1_Yellow_Tracer_762x51_HK417,ACE_B_762x51_Tracer_Dim,7.62mm 20Rnd HK417 (IR-DIM) Mag);
+	IRMAG(mjb_CUP_20Rnd_TE1_IR_Tracer_762x51_G3,CUP_20Rnd_TE1_Yellow_Tracer_762x51_G3,ACE_B_762x51_Tracer_Dim,7.62mm 20Rnd G3 (IR-DIM) Mag);
+	IRMAG(mjb_CUP_20Rnd_TE1_IR_Tracer_762x51_DMR,CUP_20Rnd_TE1_Yellow_Tracer_762x51_DMR,ACE_B_762x51_Tracer_Dim,7.62mm 20Rnd M14 (IR-DIM) Mag);
 
 	IRMAG(mjb_CUP_100Rnd_TE4_LRT4_762x54_PK_Tracer_IR_M,CUP_100Rnd_TE4_LRT4_762x54_PK_Tracer_Yellow_M,mjb_CUP_B_762x54_Ball_IR,7.62mm 100Rnd PKM (IR-DIM TE4) Box);
 
