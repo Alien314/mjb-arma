@@ -131,6 +131,11 @@ class CfgMissions {
 		MISH(tem_summawcup,Summa Winter);
 		MISH(cup_Zargabad_a3,Zargabad 2025);
 
+		MISH(Ivanivkova,Ivanivkova);
+		MISH(IvanivkovaSnow,Ivanivkova (Winter));
+		MISH(swu_public_rhode_map,Mutambara);
+		MISH(NorthTakistan,North Takistan); // coastal, barely?
+
 		MISH(pja319,G.O.S. N'Djenahoud); //' not in yet
 	  };
 	};
