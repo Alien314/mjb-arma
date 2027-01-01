@@ -1469,3 +1469,19 @@ class aircrew : basetrooper
 		"Rangefinder"
 	};
 };
+
+// RATS Zeus
+class zeus : basetrooper {
+	displayName = "Zeus";
+	vest[] = {
+		"V_TacVest_blk"
+	};
+	backpack[] = {
+		"B_CivilianBackpack_01_Sport_Red_F"
+	};
+	headgear[] = {
+		"H_Cap_marshal"
+	};
+	goggles[] = {};
+	hmd[] = {};
+};
