@@ -55,6 +55,7 @@ class CfgAmmo {
 		ace_vehicle_damage_incendiary = 1;
 		aiAmmoUsageFlags = "64 + 128 + 256";
 		allowAgainstInfantry = 1;
+		cost = 45;
 		maxSpeed = 205;
 		airFriction = 0.71;
 		submunitionAmmo = "mjb_P_DZY98";
@@ -64,6 +65,7 @@ class CfgAmmo {
 	class mjb_R_DZT98 : mjb_R_DZY98 { //thermo
 		aiAmmoUsageFlags = "64 + 128";
 		allowAgainstInfantry = 1;
+		cost = 30;
 		submunitionAmmo = "";
 		indirectHit = 8;
 		indirectHitRange = 8;
@@ -73,6 +75,7 @@ class CfgAmmo {
 		aiAmmoUsageFlags = "64 + 128 + 256";
 		allowAgainstInfantry = 1;
 		airlock = 1;
+		cost = 50;
 		submunitionAmmo = "mjb_R_DZD98_del";
 		indirecthit = 15;
 		indirecthitrange = 10;
